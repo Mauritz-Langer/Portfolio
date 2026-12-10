@@ -1,6 +1,6 @@
 # Mauritz Langer - Personal Portfolio
 
-Welcome to my personal portfolio website repository! This project showcases my work, skills, and professional journey as a Full Stack Software Engineer. It is designed with a modern, dark-themed aesthetic and built for performance and responsiveness.
+Welcome to my personal portfolio website repository! This project showcases my work, skills, and professional journey as a Cloud & Full-Stack Engineer focused on AI agents and RAG on AWS, and co-founder of VAMIT. It is designed with a modern, dark-themed aesthetic and built for performance and responsiveness.
 
 ## 🚀 Features
 
