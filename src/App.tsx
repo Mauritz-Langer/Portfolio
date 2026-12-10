@@ -93,6 +93,7 @@ type EducationItem = {
     degree: string;
     institution: string;
     period: string;
+    note?: string;
 };
 
 type EducationTranslation = {
@@ -122,7 +123,7 @@ type ProjectItem = {
     type: string;
     description: string;
     tech: string[];
-    link: string;
+    link?: string;
     color: string;
     image: string;
 };
@@ -221,8 +222,8 @@ const GlobalStyles = () => (
 const translations: Translations = {
     de: {
         meta: {
-            title: "Mauritz Langer - Software Entwickler | Full Stack & DevOps",
-            description: "Portfolio von Mauritz Langer, Full Stack Software Engineer spezialisiert auf Web, App & DevOps Architekturen. Entdecken Sie Projekte und Fähigkeiten."
+            title: "Mauritz Langer - Cloud & Full-Stack Engineer | KI-Agenten & RAG auf AWS",
+            description: "Portfolio von Mauritz Langer: Cloud & Full-Stack Engineer mit Fokus auf KI-Agenten und RAG auf AWS, Mitgründer von VAMIT. Masterarbeit mit dem Lorenz-Weegen-Preis 2026 ausgezeichnet."
         },
         nav: {
             home: "Home",
@@ -235,7 +236,7 @@ const translations: Translations = {
         hero: {
             status: "Verfügbar für Projekte",
             tagline: "Zukunft gestalten mit Code.",
-            subTagline: "Full Stack Software Engineer spezialisiert auf Web, App & DevOps Architekturen.",
+            subTagline: "Cloud & Full-Stack Engineer mit Fokus auf KI-Agenten und RAG auf AWS. Ich entwickle cloud-native Software und KI-Funktionen für industrielle Engineering-Workflows, bei Flender und mit VAMIT.",
             ctaProject: "Arbeit ansehen",
             ctaCV: "CV Download"
         },
@@ -258,8 +259,16 @@ const translations: Translations = {
                     title: "IT Professional",
                     company: "Flender GmbH",
                     period: "02.2024 - Heute",
-                    description: "Administration und Weiterentwicklung von geschäftskritischen Applikationen rund um die Teamcenter Schnittstelle. Fokus auf Performance-Optimierung und Systemstabilität.",
-                    tech: ["Teamcenter", "Java", "AWS", "Oracle"]
+                    description: "Cloud-native Software und KI-Funktionen für industrielle Engineering-Workflows rund um Teamcenter. Weiterentwicklung geschäftskritischer Applikationen mit Fokus auf Performance und Systemstabilität.",
+                    tech: ["Teamcenter", "Java", "AWS", "AWS Bedrock", "Oracle"]
+                },
+                {
+                    id: 4,
+                    title: "Mitgründer",
+                    company: "VAMIT UG",
+                    period: "Aktuell",
+                    description: "IT- und KI-Beratung für den DACH-Mittelstand und den öffentlichen Sektor. Entwicklung von KI-Agenten und RAG-Systemen auf AWS, projektweise auch als externe Unterstützung.",
+                    tech: ["AWS Bedrock", "RAG", "KI-Agenten"]
                 },
                 {
                     id: 2,
@@ -286,7 +295,8 @@ const translations: Translations = {
                     id: 1,
                     degree: "M.Sc. Informatik - Intelligente Systeme",
                     institution: "Westfälische Hochschule",
-                    period: "09.2024 - Heute"
+                    period: "09.2024 - 2026",
+                    note: "Lorenz-Weegen-Preis 2026 für die innovativste Abschlussarbeit am Campus Bocholt. Masterarbeit: Multi-Agenten-System zur Parameter-Extraktion aus technischen Zeichnungen für die 3D-Modellierung (Vision-LLMs, AWS Bedrock, RAG)."
                 },
                 {
                     id: 2,
@@ -319,6 +329,27 @@ const translations: Translations = {
             subtitle: "Einblicke in meine privaten und Open-Source Arbeiten",
             filterAll: "Alle",
             items: [
+                {
+                    id: 5,
+                    title: "Masterarbeit: Multi-Agenten-System",
+                    category: "KI & Forschung",
+                    type: "KI",
+                    description: "Multi-Agenten-System, das Parameter aus technischen Zeichnungen für die 3D-Modellierung ausliest, mit Vision-LLMs, AWS Bedrock und RAG. Ausgezeichnet mit dem Lorenz-Weegen-Preis 2026.",
+                    tech: ["Vision-LLMs", "AWS Bedrock", "RAG"],
+                    color: "from-violet-500 to-fuchsia-500",
+                    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800"
+                },
+                {
+                    id: 6,
+                    title: "VAMIT",
+                    category: "Unternehmen",
+                    type: "KI",
+                    description: "IT- und KI-Beratung mit Fokus auf KI-Agenten und RAG-Systeme auf AWS, für Mittelstand und öffentlichen Sektor. Als Mitgründer baue ich Produkte und Kundenprojekte.",
+                    tech: ["AWS", "KI-Agenten", "RAG"],
+                    link: "https://vam-it.com",
+                    color: "from-cyan-500 to-blue-600",
+                    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+                },
                 {
                     id: 1,
                     title: "DrinkDoors",
@@ -367,7 +398,7 @@ const translations: Translations = {
         },
         contact: {
             title: "Lass uns sprechen!",
-            text: "Ich bin immer offen für spannende Projekte, neue Technologien oder einfach einen entspannten Tech-Talk.",
+            text: "Ich bin offen für Projekte rund um KI-Agenten, RAG und Cloud-Architekturen auf AWS, über VAMIT oder direkt. Schreib mir gern für einen kurzen Austausch.",
             form: {
                 name: "Name",
                 namePlaceholder: "Dein Name",
@@ -389,8 +420,8 @@ const translations: Translations = {
     },
     en: {
         meta: {
-            title: "Mauritz Langer - Software Developer | Full Stack & DevOps",
-            description: "Portfolio of Mauritz Langer, Full Stack Software Engineer specializing in Web, App & DevOps Architectures. Discover projects and skills."
+            title: "Mauritz Langer - Cloud & Full-Stack Engineer | AI Agents & RAG on AWS",
+            description: "Portfolio of Mauritz Langer: Cloud & Full-Stack Engineer focused on AI agents and RAG on AWS, co-founder of VAMIT. Master's thesis awarded the Lorenz Weegen Prize 2026."
         },
         nav: {
             home: "Home",
@@ -403,7 +434,7 @@ const translations: Translations = {
         hero: {
             status: "Available for projects",
             tagline: "Building the future with code.",
-            subTagline: "Full Stack Software Engineer specializing in Web, App & DevOps Architectures.",
+            subTagline: "Cloud & Full-Stack Engineer focused on AI agents and RAG on AWS. I build cloud-native software and AI features for industrial engineering workflows, at Flender and with VAMIT.",
             ctaProject: "View Work",
             ctaCV: "Download CV"
         },
@@ -426,8 +457,16 @@ const translations: Translations = {
                     title: "IT Professional",
                     company: "Flender GmbH",
                     period: "02/2024 - Present",
-                    description: "Administration and further development of business-critical applications around the Teamcenter interface. Focus on performance optimization and system stability.",
-                    tech: ["Teamcenter", "Java", "AWS", "Oracle"]
+                    description: "Cloud-native software and AI features for industrial engineering workflows around Teamcenter. Further development of business-critical applications with a focus on performance and system stability.",
+                    tech: ["Teamcenter", "Java", "AWS", "AWS Bedrock", "Oracle"]
+                },
+                {
+                    id: 4,
+                    title: "Co-Founder",
+                    company: "VAMIT UG",
+                    period: "Current",
+                    description: "IT and AI consulting for the DACH mid-market and the public sector. Building AI agents and RAG systems on AWS, also as project-based external support.",
+                    tech: ["AWS Bedrock", "RAG", "AI Agents"]
                 },
                 {
                     id: 2,
@@ -454,7 +493,8 @@ const translations: Translations = {
                     id: 1,
                     degree: "M.Sc. Computer Science - Intelligent Systems",
                     institution: "Westphalian University of Applied Sciences",
-                    period: "09/2024 - Present"
+                    period: "09/2024 - 2026",
+                    note: "Lorenz Weegen Prize 2026 for the most innovative thesis at Campus Bocholt. Master's thesis: multi-agent system extracting parameters from technical drawings for 3D modeling (vision LLMs, AWS Bedrock, RAG)."
                 },
                 {
                     id: 2,
@@ -487,6 +527,27 @@ const translations: Translations = {
             subtitle: "Insights into my private and open-source work",
             filterAll: "All",
             items: [
+                {
+                    id: 5,
+                    title: "Master's Thesis: Multi-Agent System",
+                    category: "AI & Research",
+                    type: "AI",
+                    description: "A multi-agent system that extracts parameters from technical drawings for 3D modeling, using vision LLMs, AWS Bedrock and RAG. Awarded the Lorenz Weegen Prize 2026.",
+                    tech: ["Vision LLMs", "AWS Bedrock", "RAG"],
+                    color: "from-violet-500 to-fuchsia-500",
+                    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800"
+                },
+                {
+                    id: 6,
+                    title: "VAMIT",
+                    category: "Company",
+                    type: "AI",
+                    description: "IT and AI consulting focused on AI agents and RAG systems on AWS, for the mid-market and the public sector. As co-founder I build products and client projects.",
+                    tech: ["AWS", "AI Agents", "RAG"],
+                    link: "https://vam-it.com",
+                    color: "from-cyan-500 to-blue-600",
+                    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+                },
                 {
                     id: 1,
                     title: "DrinkDoors",
@@ -535,7 +596,7 @@ const translations: Translations = {
         },
         contact: {
             title: "Let's talk!",
-            text: "I am always open for exciting projects, new technologies, or just a relaxed tech talk.",
+            text: "I am open to projects around AI agents, RAG and cloud architectures on AWS, through VAMIT or directly. Feel free to reach out for a short chat.",
             form: {
                 name: "Name",
                 namePlaceholder: "Your Name",
@@ -692,11 +753,13 @@ export default function App() {
             "@context": "https://schema.org",
             "@type": "Person",
             "name": personalInfo.name,
-            "jobTitle": "Software Entwickler",
-            "worksFor": {
-                "@type": "Organization",
-                "name": "Flender GmbH"
-            },
+            "jobTitle": "Cloud & Full-Stack Engineer",
+            "worksFor": [
+                {"@type": "Organization", "name": "Flender GmbH"},
+                {"@type": "Organization", "name": "VAMIT UG"}
+            ],
+            "award": "Lorenz-Weegen-Preis 2026",
+            "alumniOf": {"@type": "CollegeOrUniversity", "name": "Westfälische Hochschule"},
             "url": "https://mauritz-langer.de", // Platzhalter URL
             "sameAs": [
                 personalInfo.socials.github,
@@ -759,7 +822,7 @@ export default function App() {
             bgLight: "bg-rose-50",
             borderLight: "border-rose-200",
             dotLight: "bg-rose-500",
-            items: ["AWS Bedrock", "Azure Cognitive Services", "RAG", "MCP"]
+            items: ["AWS Bedrock", "RAG", "Multi-Agent Systems", "Vision LLMs", "MCP", "Azure Cognitive Services"]
         },
         {
             name: t.skills.categories.data,
@@ -1233,6 +1296,9 @@ export default function App() {
                                                     className="text-sm text-purple-600 dark:text-purple-400 font-mono mb-1 block">{edu.period}</span>
                                                 <h4 className="text-lg font-bold text-slate-900 dark:text-white group-hover:text-purple-700 dark:group-hover:text-purple-100 transition-colors">{edu.degree}</h4>
                                                 <p className="text-slate-600 dark:text-slate-400">{edu.institution}</p>
+                                                {edu.note && (
+                                                    <p className="text-slate-600 dark:text-slate-400 text-sm mt-2 leading-relaxed">{edu.note}</p>
+                                                )}
                                             </div>
                                         </FadeIn>
                                     ))}
@@ -1362,13 +1428,15 @@ export default function App() {
                                                 <div>
                                                     <h3 className="text-xl font-bold text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">{project.title}</h3>
                                                 </div>
-                                                <a href={project.link} target="_blank" rel="noreferrer"
-                                                   className="w-10 h-10 rounded-full bg-gray-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white hover:bg-gray-200 dark:hover:bg-white hover:text-slate-900 dark:hover:text-black transition-colors"
-                                                   aria-label={`View ${project.title}`}>
-                                                    <ArrowUpRight size={20}/>
-                                                </a>
+                                                {project.link && (
+                                                    <a href={project.link} target="_blank" rel="noreferrer"
+                                                       className="w-10 h-10 rounded-full bg-gray-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white hover:bg-gray-200 dark:hover:bg-white hover:text-slate-900 dark:hover:text-black transition-colors"
+                                                       aria-label={`View ${project.title}`}>
+                                                        <ArrowUpRight size={20}/>
+                                                    </a>
+                                                )}
                                             </div>
-                                            <p className="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-grow line-clamp-3">
+                                            <p className="text-slate-600 dark:text-slate-400 text-sm mb-6 flex-grow line-clamp-5">
                                                 {project.description}
                                             </p>
                                             <div className="flex flex-wrap gap-2 mt-auto">
