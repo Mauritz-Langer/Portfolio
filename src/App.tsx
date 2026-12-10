@@ -256,22 +256,30 @@ const translations: Translations = {
             jobs: [
                 {
                     id: 1,
-                    title: "IT Professional",
+                    title: "IT Architect & Service Integrator",
                     company: "Flender GmbH",
-                    period: "02.2024 - Heute",
-                    description: "Cloud-native Software und KI-Funktionen für industrielle Engineering-Workflows rund um Teamcenter. Weiterentwicklung geschäftskritischer Applikationen mit Fokus auf Performance und Systemstabilität.",
-                    tech: ["Teamcenter", "Java", "AWS", "AWS Bedrock", "Oracle"]
-                },
-                {
-                    id: 4,
-                    title: "Mitgründer",
-                    company: "VAMIT UG",
-                    period: "Aktuell",
-                    description: "IT- und KI-Beratung für den DACH-Mittelstand und den öffentlichen Sektor. Entwicklung von KI-Agenten und RAG-Systemen auf AWS, projektweise auch als externe Unterstützung.",
-                    tech: ["AWS Bedrock", "RAG", "KI-Agenten"]
+                    period: "10.2026 - Heute",
+                    description: "Konzeption und Integration cloud-nativer Services rund um Siemens Teamcenter (PLM). Schwerpunkt auf AWS-Backends (Lambda, Bedrock), Spring-Boot- und FastAPI-Services sowie KI-gestützten Funktionen wie RAG und MCP-basierten Agenten für Engineering-Workflows.",
+                    tech: ["Teamcenter", "AWS Lambda", "Bedrock", "FastAPI", "MCP"]
                 },
                 {
                     id: 2,
+                    title: "Co-Founder",
+                    company: "VAMIT",
+                    period: "10.2026 - Heute",
+                    description: "Mitgründung einer IT- und KI-Beratung für B2B-Kunden in der DACH-Region und im öffentlichen Sektor der EU. Verantwortlich für technische Architektur und Produktentwicklung.",
+                    tech: ["AWS Bedrock", "RAG", "KI-Agenten"]
+                },
+                {
+                    id: 3,
+                    title: "IT-Professional",
+                    company: "Flender GmbH",
+                    period: "02.2024 - 09.2026",
+                    description: "Entwicklung und Betrieb von Full-Stack-Anwendungen zwischen PLM-Systemen und modernen Web-Architekturen: Backend-Schnittstellen zu Siemens Teamcenter mit Spring Boot, serverlose Geschäftslogik mit AWS Lambda und modulare Angular-Oberflächen für Ingenieure.",
+                    tech: ["Spring Boot", "AWS Lambda", "Angular", "Teamcenter"]
+                },
+                {
+                    id: 4,
                     title: "Fachinformatiker Anwendungsentwicklung",
                     company: "Flender GmbH",
                     period: "01.2022 - 02.2024",
@@ -279,11 +287,11 @@ const translations: Translations = {
                     tech: ["C#", ".NET", "SQL"]
                 },
                 {
-                    id: 3,
-                    title: "Ausbildung Fachinformatiker",
+                    id: 5,
+                    title: "Duales Studium Wirtschaftsinformatik",
                     company: "Flender GmbH",
-                    period: "07.2020 - 01.2022",
-                    description: "Duale Ausbildung mit Schwerpunkten in PLM und Infrastruktur. Frühe Übernahme von Verantwortung im Bereich der REST-API-Entwicklung.",
+                    period: "07.2020 - 02.2024",
+                    description: "Duales Studium mit Schwerpunkten in PLM und Infrastruktur. Frühe Übernahme von Verantwortung im Bereich der REST-API-Entwicklung.",
                     tech: ["Python", "REST API", "Linux"]
                 }
             ]
@@ -295,14 +303,15 @@ const translations: Translations = {
                     id: 1,
                     degree: "M.Sc. Informatik - Intelligente Systeme",
                     institution: "Westfälische Hochschule",
-                    period: "09.2024 - 2026",
-                    note: "Lorenz-Weegen-Preis 2026 für die innovativste Abschlussarbeit am Campus Bocholt. Masterarbeit: Multi-Agenten-System zur Parameter-Extraktion aus technischen Zeichnungen für die 3D-Modellierung (Vision-LLMs, AWS Bedrock, RAG)."
+                    period: "09.2024 - 08.2026",
+                    note: "Note: 1,0. Lorenz-Weegen-Preis 2026 für die innovativste Abschlussarbeit am Campus Bocholt. Masterarbeit: Multi-Agenten-System zur Parameter-Extraktion aus technischen Zeichnungen für die 3D-Modellierung (Vision-LLMs, AWS Bedrock, RAG)."
                 },
                 {
                     id: 2,
                     degree: "B.A. Wirtschaftsinformatik",
                     institution: "Westfälische Hochschule",
-                    period: "07.2020 - 02.2024"
+                    period: "09.2020 - 02.2024",
+                    note: "Note: 1,4"
                 },
                 {id: 3, degree: "VWA Betriebswirt", institution: "IHK Münster", period: "07.2020 - 10.2023"},
                 {
@@ -454,34 +463,42 @@ const translations: Translations = {
             jobs: [
                 {
                     id: 1,
-                    title: "IT Professional",
+                    title: "IT Architect & Service Integrator",
                     company: "Flender GmbH",
-                    period: "02/2024 - Present",
-                    description: "Cloud-native software and AI features for industrial engineering workflows around Teamcenter. Further development of business-critical applications with a focus on performance and system stability.",
-                    tech: ["Teamcenter", "Java", "AWS", "AWS Bedrock", "Oracle"]
-                },
-                {
-                    id: 4,
-                    title: "Co-Founder",
-                    company: "VAMIT UG",
-                    period: "Current",
-                    description: "IT and AI consulting for the DACH mid-market and the public sector. Building AI agents and RAG systems on AWS, also as project-based external support.",
-                    tech: ["AWS Bedrock", "RAG", "AI Agents"]
+                    period: "10/2026 - Present",
+                    description: "Designing and integrating cloud-native services around Siemens Teamcenter (PLM). Focus on AWS-based backends (Lambda, Bedrock), Spring Boot and FastAPI services, and AI-assisted features such as RAG and MCP-based agents for engineering workflows.",
+                    tech: ["Teamcenter", "AWS Lambda", "Bedrock", "FastAPI", "MCP"]
                 },
                 {
                     id: 2,
-                    title: "Application Development Specialist",
+                    title: "Co-Founder",
+                    company: "VAMIT",
+                    period: "10/2026 - Present",
+                    description: "Co-founded an IT and AI consulting firm for B2B customers in the DACH region and the EU public sector. Responsible for technical architecture and product development.",
+                    tech: ["AWS Bedrock", "RAG", "AI Agents"]
+                },
+                {
+                    id: 3,
+                    title: "IT Professional",
+                    company: "Flender GmbH",
+                    period: "02/2024 - 09/2026",
+                    description: "Developing and maintaining full-stack applications between PLM systems and modern web architectures: backend interfaces to Siemens Teamcenter with Spring Boot, serverless business logic with AWS Lambda and modular Angular UIs for engineers.",
+                    tech: ["Spring Boot", "AWS Lambda", "Angular", "Teamcenter"]
+                },
+                {
+                    id: 4,
+                    title: "IT Specialist for Application Development",
                     company: "Flender GmbH",
                     period: "01/2022 - 02/2024",
                     description: "Development of a complex interface between Teamcenter and various business applications. Implementation of automation processes.",
                     tech: ["C#", ".NET", "SQL"]
                 },
                 {
-                    id: 3,
-                    title: "Apprenticeship IT Specialist",
+                    id: 5,
+                    title: "Dual Study Programme Business Informatics",
                     company: "Flender GmbH",
-                    period: "07/2020 - 01/2022",
-                    description: "Dual training with focus on PLM and infrastructure. Early assumption of responsibility in REST API development.",
+                    period: "07/2020 - 02/2024",
+                    description: "Dual study programme with focus on PLM and infrastructure. Early responsibility in REST API development.",
                     tech: ["Python", "REST API", "Linux"]
                 }
             ]
@@ -493,14 +510,15 @@ const translations: Translations = {
                     id: 1,
                     degree: "M.Sc. Computer Science - Intelligent Systems",
                     institution: "Westphalian University of Applied Sciences",
-                    period: "09/2024 - 2026",
-                    note: "Lorenz Weegen Prize 2026 for the most innovative thesis at Campus Bocholt. Master's thesis: multi-agent system extracting parameters from technical drawings for 3D modeling (vision LLMs, AWS Bedrock, RAG)."
+                    period: "09/2024 - 08/2026",
+                    note: "Grade: 1.0. Lorenz Weegen Prize 2026 for the most innovative thesis at Campus Bocholt. Master's thesis: multi-agent system extracting parameters from technical drawings for 3D modeling (vision LLMs, AWS Bedrock, RAG)."
                 },
                 {
                     id: 2,
                     degree: "B.A. Business Informatics",
                     institution: "Westphalian University of Applied Sciences",
-                    period: "07/2020 - 02/2024"
+                    period: "09/2020 - 02/2024",
+                    note: "Grade: 1.4"
                 },
                 {id: 3, degree: "VWA Business Administrator", institution: "IHK Münster", period: "07/2020 - 10/2023"},
                 {
